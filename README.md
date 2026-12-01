@@ -205,7 +205,7 @@ Razorpay account (test mode)
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/mern-ecommerce.git
+git clone https://github.com/Ranjit2000/mern-ecommerce.git
 cd mern-ecommerce
 ```
 

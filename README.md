@@ -6,7 +6,7 @@
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge)](https://mern-ecommerce-eight-vert.vercel.app)
 [![Backend](https://img.shields.io/badge/Backend-API%20Live-green?style=for-the-badge)](https://mern-ecommerce-backend-qwsw.onrender.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge)](https://github.com/YOUR_USERNAME/mern-ecommerce)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge)](https://github.com/Ranjit2000/mern-ecommerce)
 
 ![ShopMERN](client/public/screenshots/Home.png)
 
